@@ -38,6 +38,9 @@ npx skills@latest add Klerith/fernando-skills
 
 Prefer writing/updating a spec before implementing non-trivial features, then implement against that spec, per the practices documented in that skills repo.
 
+## Skills
+Usa siempre /frontend-desing para diseñar la interfaz de usuario.
+
 ## Architecture notes
 
 - App Router only (`app/` directory) — no `pages/` router.
