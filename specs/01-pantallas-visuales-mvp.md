@@ -1,6 +1,6 @@
 # SPEC 01 — Pantallas visuales del MVP de Arcade Vault
 
-> **Status:** Aprobado 
+> **Status:** Implementado 
 > **Depends on:** —
 > **Date:** 2026-08-06
 > **Objective:** Implementar como rutas reales de Next.js todas las pantallas visuales de Arcade Vault (biblioteca, detalle de juego, reproductor simulado, autenticación y salón de la fama) descritas en `references/templates/`, sin lógica de juego real ni backend.
